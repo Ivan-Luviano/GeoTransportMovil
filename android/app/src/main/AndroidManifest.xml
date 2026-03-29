@@ -2,6 +2,11 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
 
+ <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <application
       android:name=".MainApplication"
       android:label="@string/app_name"
@@ -11,6 +16,9 @@
       android:theme="@style/AppTheme"
       android:usesCleartextTraffic="${usesCleartextTraffic}"
       android:supportsRtl="true">
+      <meta-data
+  android:name="com.google.android.geo.API_KEY"
+  android:value="AIzaSyBv8YjBa3RheRBRtE0MUOwBrdY96tVXSvk"/>
       <activity
         android:name=".MainActivity"
         android:label="@string/app_name"
@@ -23,5 +31,8 @@
             <category android:name="android.intent.category.LAUNCHER" />
         </intent-filter>
       </activity>
+      <meta-data
+  android:name="com.google.firebase.messaging.default_notification_channel_id"
+  android:value="default"/>
     </application>
 </manifest>

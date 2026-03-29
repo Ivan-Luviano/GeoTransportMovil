@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "238181688782",
+    "project_id": "microstejupilco",
+    "storage_bucket": "microstejupilco.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:238181688782:android:0020a963786274b9acb79f",
+        "android_client_info": {
+          "package_name": "com.microstejupilco"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYZm1rzU2dCItJHHWfHugoDaAR7r3LN1M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
